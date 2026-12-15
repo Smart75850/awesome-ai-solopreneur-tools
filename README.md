@@ -77,6 +77,7 @@
 | [n8n](https://n8n.io) | Open-source workflow automation | Free / $20/mo | [Review 鈫抅(https://aisolotools.com) |
 | [Zapier](https://zapier.com) | Connect apps and automate tasks | Free / $19.99/mo | [Review 鈫抅(https://aisolotools.com) |
 | [Relevance AI](https://relevanceai.com) | AI agents for business automation | Free / $19/mo | [Review 鈫抅(https://aisolotools.com) |
+| [Cotton](https://www.heycotton.app) | Chrome extension that works in your own signed-in Chrome and does tasks on your sites, like filling forms or collecting data into a sheet, while you still press the buttons that send, post, pay or delete | Freemium | [Community Pick] |
 
 ---
 
