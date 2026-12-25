@@ -49,6 +49,7 @@
 | [Descript](https://descript.com) | AI video and podcast editing | Free / $24/mo | [Review 鈫抅(https://aisolotools.com) |
 | [SurferSEO](https://surferseo.com) | AI-powered SEO optimization | $89/mo | [Review 鈫抅(https://aisolotools.com) |
 | [Buffer AI](https://buffer.com/ai) | AI social media management | Free / $6/mo | [Review 鈫抅(https://aisolotools.com) |
+| [Sofia](https://www.sofia-post.com/en) | Draft and schedule social posts from business photos with AI | Free / from €9 per location per month | [Community Pick] |
 | [Opus Clip](https://opus.pro) | AI short-form video repurposing | Free / $19/mo | [Review 鈫抅(https://aisolotools.com) |
 | [Smart Agent](https://github.com/Smart75850/smart-agent) | 7-platform social media scraper + AI viral analysis | Free / **¥499 Pro** | [Review 鈫抅(https://aisolotools.com) |
 
